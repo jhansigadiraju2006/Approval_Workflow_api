@@ -149,8 +149,9 @@ API runs on `http://localhost:5000`; check `http://localhost:5000/api/health`.
 4. Verify `https://<your-service>.onrender.com/api/health` returns `database: connected`.
 
 ## 8. Live Links
-- Frontend: `<add live frontend URL>`
-- Backend: `<add live backend URL>`
+- Frontend: Not included in this submission (backend-only assignment)
+- Backend: https://approval-workflow-api-0u1i.onrender.com
+- Health check: https://approval-workflow-api-0u1i.onrender.com/api/health
 
 ## 9. Folder Structure
 ```
