@@ -33,6 +33,7 @@ app.get('/api/health', (req, res) => {
 
 app.use('/api/auth', require('./routes/authRoutes'));
 app.use('/api/slots', require('./routes/slotRoutes'));
+app.use('/api/bookings', require('./routes/bookingRoutes'));
 
 app.use(notFound);
 app.use(errorHandler);
