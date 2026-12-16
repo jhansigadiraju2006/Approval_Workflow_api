@@ -150,7 +150,7 @@ API runs on `http://localhost:5000`; check `http://localhost:5000/api/health`.
 
 ## 8. Live Links
 - Frontend: Not included in this submission (backend-only assignment)
-- Backend: https://interview-slot-backend.onrender.com/
+- Backend: https://interview-slot-backend.onrender.com
 - Health check: https://interview-slot-backend.onrender.com/api/health
 
 ## 9. Folder Structure
