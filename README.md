@@ -6,7 +6,6 @@ REST API where **recruiters** publish interview slots and **candidates** book th
 
 ## Live Links
 
-- **Frontend:** Not included in this submission (backend-only assignment)
 - **Backend:** https://interview-slot-backend.onrender.com
 - **Health check:** https://interview-slot-backend.onrender.com/api/health
 
