@@ -1,5 +1,12 @@
 # Interview Slot Management System — Backend (FSD-27)
 
+## Live Links
+* **Backend (Render):** https://interview-slot-management-system-api.onrender.com
+* **Health check:** https://interview-slot-management-system-api.onrender.com/api/health
+* **GitHub repository:** https://github.com/jhansigadiraju2006/Interview_Slot_Management_System_api
+
+> Hosted on Render's free tier: after ~15 minutes idle the first request can take 30-60 seconds while the service wakes up.
+
 ## Project Overview
 REST backend that lets **recruiters** publish interview slots and **candidates** book them.
 Data lives in MongoDB, every API (except register/login/health) is protected by JWT, and the
@@ -120,13 +127,6 @@ Create a **Web Service** from the GitHub repo with:
 
 Set the environment variables listed above (`MONGODB_URI`, `JWT_SECRET`, `CORS_ALLOWED_ORIGINS`, ...).
 In MongoDB Atlas, allow Render's IPs (Network Access -> `0.0.0.0/0` for the assignment).
-
-## Live Links
-* **Backend (Render):** https://interview-slot-management-system-api.onrender.com
-* **Health check:** https://interview-slot-management-system-api.onrender.com/api/health
-* **GitHub repository:** https://github.com/jhansigadiraju2006/Interview_Slot_Management_System_api
-
-> Hosted on Render's free tier: after ~15 minutes idle the first request can take 30-60 seconds while the service wakes up.
 
 ## Folder Structure
 ```
