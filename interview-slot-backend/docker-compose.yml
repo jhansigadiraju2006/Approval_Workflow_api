@@ -1,0 +1,11 @@
+# Local MongoDB for development:  docker compose up -d
+services:
+  mongo:
+    image: mongo:7
+    container_name: interview-slot-mongo
+    ports:
+      -  "27018:27017"
+    volumes:
+      - mongo_data:/data/db
+volumes:
+  mongo_data:
