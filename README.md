@@ -3,6 +3,7 @@
 ## Live Links
 * Backend: https://interview-slot-management-system-api-1.onrender.com
 * Health check: https://interview-slot-management-system-api-1.onrender.com/api/health
+* Swagger UI: https://interview-slot-management-system-api-1.onrender.com/swagger-ui.html
 * **GitHub repository:** https://github.com/jhansigadiraju2006/Interview_Slot_Management_System_api
 
 > Hosted on Render's free tier: after ~15 minutes idle the first request can take 30-60 seconds while the service wakes up.
@@ -39,6 +40,9 @@ Send `Authorization: Bearer <token>` on every protected call. Dates `yyyy-MM-dd`
 | Method | Endpoint | Role | Description |
 |---|---|---|---|
 | GET | `/api/health` | public | Health check |
+| GET | `/` | public | Health check (same as /api/health) |
+| GET | `/swagger-ui.html` | public | Swagger UI (interactive API docs) |
+| GET | `/v3/api-docs` | public | OpenAPI JSON |
 | POST | `/api/auth/register` | public | `{name,email,password,role}` → token |
 | POST | `/api/auth/login` | public | `{email,password}` → token |
 | GET | `/api/auth/me` | any | Current user |
