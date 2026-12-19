@@ -105,7 +105,7 @@ Server: http://localhost:8080 — check `GET /api/health`.
 ```bash
 BASE=http://localhost:8080
 # or against the live deployment:
-# BASE=https://interview-slot-management-system-api.onrender.com
+# BASE=https://interview-slot-management-system-api-1.onrender.com
 # recruiter
 curl -s -X POST $BASE/api/auth/register -H 'Content-Type: application/json' \
   -d '{"name":"Rita","email":"rita@x.com","password":"secret1","role":"RECRUITER"}'
