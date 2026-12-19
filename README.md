@@ -1,8 +1,8 @@
 # Interview Slot Management System — Backend (FSD-27)
 
 ## Live Links
-* **Backend (Render):** https://interview-slot-management-system-api.onrender.com
-* **Health check:** https://interview-slot-management-system-api.onrender.com/api/health
+* Backend: https://interview-slot-management-system-api-1.onrender.com
+* Health check: https://interview-slot-management-system-api-1.onrender.com/api/health
 * **GitHub repository:** https://github.com/jhansigadiraju2006/Interview_Slot_Management_System_api
 
 > Hosted on Render's free tier: after ~15 minutes idle the first request can take 30-60 seconds while the service wakes up.
